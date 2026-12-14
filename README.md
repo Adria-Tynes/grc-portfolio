@@ -1,2 +1,21 @@
-# grc-portfolio
-GRC projects for a simulated SaaS company
+# GRC Portfolio
+
+Hands-on governance, risk, and compliance (GRC) projects built around one
+fictional company, Northbeam Analytics: a 50-person remote SaaS startup on AWS
+that needs to prove its security to enterprise customers.
+
+All company data is fictional and created for learning purposes.
+
+## Projects
+
+| # | Project | Status |
+|---|---------|--------|
+| 1 | [Risk Assessment](01-risk-assessment) | Complete |
+| 2 | Security Policy (Acceptable Use Policy) | In progress |
+| 3 | Framework Gap Analysis (ISO 27001 / NIST CSF) | Planned |
+| 4 | Vendor Risk Assessment | Planned |
+| 5 | Audit and Compliance Mapping (SOC 2) | Planned |
+
+## Skills practiced
+Risk assessment, risk registers, policy writing, control frameworks
+(ISO 27001, NIST CSF, SOC 2), third-party risk, and audit evidence mapping.
