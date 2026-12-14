@@ -11,7 +11,7 @@ All company data is fictional and created for learning purposes.
 | # | Project | Status |
 |---|---------|--------|
 | 1 | [Risk Assessment](01-risk-assessment) | Complete |
-| 2 | Security Policy (Acceptable Use Policy) | Complete |
+| 2 | [Security Policy (Acceptable Use Policy)](02-security-policy) | Complete |
 | 3 | Framework Gap Analysis (ISO 27001 / NIST CSF) | Planned |
 | 4 | Vendor Risk Assessment | Planned |
 | 5 | Audit and Compliance Mapping (SOC 2) | Planned |
