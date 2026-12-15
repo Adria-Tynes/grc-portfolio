@@ -15,6 +15,7 @@ All company data is fictional and created for learning purposes.
 | 3 | [Framework Gap Analysis (ISO 27001 / NIST CSF)](03-gap-analysis) | Complete |
 | 4 | [Vendor Risk Assessment](04-vendor-risk) | Complete |
 | 5 | [SOC 2 Control Mapping](05-soc2-mapping) | Complete |
+| 6 | [AI Governance Assessment](06-ai-governance) | Complete |
 
 ## Skills practiced
 Risk assessment, risk registers, policy writing, control frameworks
