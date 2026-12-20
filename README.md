@@ -16,7 +16,8 @@ All company data is fictional and created for learning purposes.
 | 4 | [Vendor Risk Assessment](04-vendor-risk) | Complete |
 | 5 | [SOC 2 Control Mapping](05-soc2-mapping) | Complete |
 | 6 | [AI Governance Assessment](06-ai-governance) | Complete |
+| 7 | [Incident Response Plan and Tabletop Exercise](07-incident-response) | Complete |
 
 ## Skills practiced
 Risk assessment, risk registers, policy writing, control frameworks
-(ISO 27001, ISO/IEC 42001, SOC 2), third-party risk, and audit evidence mapping.
+(ISO 27001, ISO/IEC 42001, SOC 2), third-party risk, incident response, and audit evidence mapping. 
